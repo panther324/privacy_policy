@@ -60,9 +60,11 @@ We value your trust and strive to use commercially acceptable means of protectin
 
 ## 6. Children’s Privacy
 
-Our app does not knowingly collect personally identifiable information from children under the age of 13.
+Our application is not intended for children under the age of 13.
 
-If we discover that a child has provided personal information, we will immediately delete it.
+We do not knowingly collect personally identifiable information from children under 13. If we become aware that a child has provided personal information, we will take steps to remove such information from our servers.
+
+If you are a parent or guardian and you are aware that your child has provided personal information, please contact us so that we can take necessary actions.
 
 ---
 
