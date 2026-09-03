@@ -12,8 +12,6 @@ This Privacy Policy explains how we collect, use, and disclose information when 
 
 This Privacy Policy applies to the **Cos Line** mobile application, developed and published by **PM Tech Studio**.
 
-If you have any questions about this Privacy Policy, you can contact us at:
-
 ## 1. Information We Collect
 
 We do not collect any personally identifiable information directly.
